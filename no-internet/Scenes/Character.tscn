@@ -65,12 +65,14 @@ animations = [{
 size = Vector2(54, 58)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vwokm"]
-size = Vector2(63.955, 36.235)
+size = Vector2(63.955, 32.17)
 
 [node name="CharacterBody2D" type="CharacterBody2D"]
+collision_mask = 6
 script = ExtResource("1_xjudc")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_a1app")
 animation = &"idle"
 
@@ -79,5 +81,5 @@ position = Vector2(1, -1)
 shape = SubResource("RectangleShape2D_j4rvj")
 
 [node name="SlideCol" type="CollisionShape2D" parent="."]
-position = Vector2(0, 13.245)
+position = Vector2(0, 11.97)
 shape = SubResource("RectangleShape2D_vwokm")

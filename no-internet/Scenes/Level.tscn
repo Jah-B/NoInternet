@@ -1,11 +1,28 @@
-[gd_scene load_steps=3 format=3 uid="uid://542ce5wgdpst"]
+[gd_scene load_steps=5 format=3 uid="uid://542ce5wgdpst"]
 
 [ext_resource type="PackedScene" uid="uid://c7c7h78p45xt0" path="res://Scenes/ParralaxBG.tscn" id="1_4iavl"]
+[ext_resource type="Script" path="res://SCripts/main.gd" id="1_yqpgl"]
 [ext_resource type="PackedScene" uid="uid://cgxk6cbl4k7kq" path="res://Scenes/Character.tscn" id="2_xheqb"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ltt74"]
+size = Vector2(576, 24)
+
 [node name="Level" type="Node2D"]
+script = ExtResource("1_yqpgl")
 
 [node name="ParallaxBackground" parent="." instance=ExtResource("1_4iavl")]
 
-[node name="CharacterBody2D" parent="." instance=ExtResource("2_xheqb")]
-position = Vector2(54, 299)
+[node name="Gerald" parent="." instance=ExtResource("2_xheqb")]
+position = Vector2(50, 272)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(288, 162)
+zoom = Vector2(2, 2)
+
+[node name="GroundCol" type="StaticBody2D" parent="Camera2D"]
+position = Vector2(-288, -162)
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Camera2D/GroundCol"]
+position = Vector2(288, 312)
+shape = SubResource("RectangleShape2D_ltt74")
