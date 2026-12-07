@@ -21,7 +21,6 @@ func _ready():
 
 func ToggleJumpExtension(Active):
 	JUMP_EXTENSION_ACTIVE = Active
-	print(Active)
 
 func DetermineAnimState():
 	if FIRST_JUMP == false:
@@ -52,8 +51,7 @@ func _physics_process(delta):
 			velocity.y = INITIAL_JUMP_SPEED 
 			ToggleJumpExtension(true)
 			JUMP_EXTENSION_TIMER.start()
-		#else:
-			#$AnimatedSprite2D.play("walk")
+
 	else:
 		if Input.is_action_pressed("Jump") and JUMP_EXTENSION_ACTIVE == true:
 			velocity.y += CONTINUED_JUMP_SPEED

@@ -1,6 +1,6 @@
 [gd_scene load_steps=11 format=3 uid="uid://cgxk6cbl4k7kq"]
 
-[ext_resource type="Script" path="res://SCripts/character.gd" id="1_xjudc"]
+[ext_resource type="Script" path="res://Scripts/character.gd" id="1_xjudc"]
 [ext_resource type="Texture2D" uid="uid://c8bjqef4t1b6h" path="res://Assets/Gerald-Sheet.png" id="2_ram2h"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_734it"]
