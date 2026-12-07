@@ -1,0 +1,83 @@
+[gd_scene load_steps=11 format=3 uid="uid://cgxk6cbl4k7kq"]
+
+[ext_resource type="Script" path="res://SCripts/character.gd" id="1_xjudc"]
+[ext_resource type="Texture2D" uid="uid://c8bjqef4t1b6h" path="res://Assets/Gerald-Sheet.png" id="2_ram2h"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_734it"]
+atlas = ExtResource("2_ram2h")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vr6ro"]
+atlas = ExtResource("2_ram2h")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sy13n"]
+atlas = ExtResource("2_ram2h")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ddjsc"]
+atlas = ExtResource("2_ram2h")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_noqjj"]
+atlas = ExtResource("2_ram2h")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_a1app"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_734it")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vr6ro")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sy13n")
+}],
+"loop": true,
+"name": &"slide",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ddjsc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_noqjj")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j4rvj"]
+size = Vector2(54, 58)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vwokm"]
+size = Vector2(63.955, 36.235)
+
+[node name="CharacterBody2D" type="CharacterBody2D"]
+script = ExtResource("1_xjudc")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_a1app")
+animation = &"idle"
+
+[node name="RunCol" type="CollisionShape2D" parent="."]
+position = Vector2(1, -1)
+shape = SubResource("RectangleShape2D_j4rvj")
+
+[node name="SlideCol" type="CollisionShape2D" parent="."]
+position = Vector2(0, 13.245)
+shape = SubResource("RectangleShape2D_vwokm")

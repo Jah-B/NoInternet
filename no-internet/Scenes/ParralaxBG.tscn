@@ -1,0 +1,73 @@
+[gd_scene load_steps=9 format=3 uid="uid://c7c7h78p45xt0"]
+
+[ext_resource type="Texture2D" uid="uid://c5f6s0rgms5n4" path="res://Assets/SkyBG/1.png" id="1_uj441"]
+[ext_resource type="Texture2D" uid="uid://ds8d3yglu63n4" path="res://Assets/SkyBG/2.png" id="2_5gksr"]
+[ext_resource type="Texture2D" uid="uid://03eebi31djj" path="res://Assets/SkyBG/3.png" id="3_g5eup"]
+[ext_resource type="Texture2D" uid="uid://c65t00730rr2o" path="res://Assets/SkyBG/4.png" id="4_qcwx3"]
+[ext_resource type="Texture2D" uid="uid://bqdtjwy5itgye" path="res://Assets/SkyBG/5.png" id="5_pl126"]
+[ext_resource type="Texture2D" uid="uid://pw8tewm5jn0h" path="res://Assets/SkyBG/6.png" id="6_6fciy"]
+[ext_resource type="Texture2D" uid="uid://c0jbch7uennq1" path="res://Assets/ParallaxTiles.png" id="7_yi4ht"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_adfid"]
+size = Vector2(524, 10.585)
+
+[node name="ParallaxBackground" type="ParallaxBackground"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_uj441")
+centered = false
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.6, 1)
+motion_mirroring = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer"]
+texture = ExtResource("2_5gksr")
+centered = false
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.7, 1)
+motion_mirroring = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer2"]
+texture = ExtResource("3_g5eup")
+centered = false
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.8, 1)
+motion_mirroring = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer3"]
+texture = ExtResource("4_qcwx3")
+centered = false
+
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.9, 1)
+motion_mirroring = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer4"]
+texture = ExtResource("5_pl126")
+centered = false
+
+[node name="ParallaxLayer5" type="ParallaxLayer" parent="."]
+motion_mirroring = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer5"]
+texture = ExtResource("6_6fciy")
+centered = false
+
+[node name="ParallaxLayer6" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(1.1, 1)
+motion_mirroring = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer6"]
+position = Vector2(0, 323.585)
+texture = ExtResource("7_yi4ht")
+centered = false
+
+[node name="Area2D" type="Area2D" parent="."]
+position = Vector2(0, 323.585)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(262, 12.53)
+shape = SubResource("RectangleShape2D_adfid")

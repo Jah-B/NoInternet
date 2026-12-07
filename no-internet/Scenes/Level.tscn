@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://542ce5wgdpst"]
+
+[ext_resource type="PackedScene" uid="uid://c7c7h78p45xt0" path="res://Scenes/ParralaxBG.tscn" id="1_4iavl"]
+[ext_resource type="PackedScene" uid="uid://cgxk6cbl4k7kq" path="res://Scenes/Character.tscn" id="2_xheqb"]
+
+[node name="Level" type="Node2D"]
+
+[node name="ParallaxBackground" parent="." instance=ExtResource("1_4iavl")]
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("2_xheqb")]
+position = Vector2(54, 299)
