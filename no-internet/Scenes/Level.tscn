@@ -1,8 +1,9 @@
-[gd_scene load_steps=5 format=3 uid="uid://542ce5wgdpst"]
+[gd_scene load_steps=6 format=3 uid="uid://542ce5wgdpst"]
 
 [ext_resource type="PackedScene" uid="uid://c7c7h78p45xt0" path="res://Scenes/ParralaxBG.tscn" id="1_4iavl"]
 [ext_resource type="Script" path="res://SCripts/main.gd" id="1_yqpgl"]
 [ext_resource type="PackedScene" uid="uid://cgxk6cbl4k7kq" path="res://Scenes/Character.tscn" id="2_xheqb"]
+[ext_resource type="PackedScene" uid="uid://cetjnpo84lbup" path="res://Scenes/hud.tscn" id="4_dvrvm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ltt74"]
 size = Vector2(576, 24)
@@ -26,3 +27,5 @@ collision_layer = 2
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Camera2D/GroundCol"]
 position = Vector2(288, 312)
 shape = SubResource("RectangleShape2D_ltt74")
+
+[node name="HUD" parent="." instance=ExtResource("4_dvrvm")]
