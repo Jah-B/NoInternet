@@ -23,12 +23,16 @@ func new_game():
 	speed = START_SPEED
 	Score = 0
 	$HUD.get_node("TextFlicker").start
+	HazardManager.NewGame()
 
 func begin_game():
 	GameStarted = true
 	$HUD.get_node("StartLabel").visible = false
 	$HUD.get_node("TextFlicker").stop()
+	emit_signal("BeginGame")
+	HazardManager.BEGIN_GAME()
 
+ 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta):
 	if GameStarted == true:

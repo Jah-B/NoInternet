@@ -17,7 +17,7 @@ config/icon="res://Assets/icon.svg"
 
 [autoload]
 
-Main="*res://Scripts/main.gd"
+HazardManager="*res://Scripts/HazardSpawner.gd"
 
 [input]
 
@@ -49,5 +49,6 @@ Slide={
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"

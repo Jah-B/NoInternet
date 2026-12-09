@@ -65,3 +65,12 @@ motion_mirroring = Vector2(576, 0)
 position = Vector2(0, 292)
 texture = ExtResource("7_yi4ht")
 centered = false
+
+[node name="HazardSpawner" type="Node2D" parent="."]
+position = Vector2(678, 291)
+
+[node name="AllowSpawnTimer" type="Timer" parent="HazardSpawner"]
+wait_time = 0.5
+one_shot = true
+
+[connection signal="timeout" from="HazardSpawner/AllowSpawnTimer" to="HazardSpawner" method="ALLOW_HAZARD_SPAWNS"]

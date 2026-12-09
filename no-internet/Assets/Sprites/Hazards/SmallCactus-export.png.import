@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cjjcipgxhe7dy"
-path="res://.godot/imported/SmallCactus.png-31575aa0352efd55cf1568a852473127.ctex"
+uid="uid://b1aagxrxkergw"
+path="res://.godot/imported/SmallCactus-export.png-a57131726de45edbc443501422540615.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprites/Hazards/SmallCactus.png"
-dest_files=["res://.godot/imported/SmallCactus.png-31575aa0352efd55cf1568a852473127.ctex"]
+source_file="res://Assets/Sprites/Hazards/SmallCactus-export.png"
+dest_files=["res://.godot/imported/SmallCactus-export.png-a57131726de45edbc443501422540615.ctex"]
 
 [params]
 
